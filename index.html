@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TypeRace Online</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <main class="container">
+    <section id="join-screen" class="card">
+      <h1>TypeRace Online</h1>
+      <div class="field">
+        <label>Display name</label>
+        <input id="name" maxlength="20" placeholder="e.g. Ada"/>
+      </div>
+      <div class="field">
+        <label>Room code</label>
+        <input id="room" maxlength="10" placeholder="e.g. RACE1"/>
+      </div>
+      <div class="field">
+        <label>WebSocket URL</label>
+        <input id="wsurl" placeholder="wss://typerace-online.fly.dev"/>
+      </div>
+      <button id="join-btn">Join</button>
+      <p class="hint">Tip: share the same room code with friends (2–4 players).</p>
+    </section>
+
+    <section id="lobby-screen" class="card hidden">
+      <h2>Lobby: <span id="room-id">—</span></h2>
+      <ul id="players"></ul>
+      <button id="ready-btn">I’m Ready</button>
+      <p class="hint">Game starts when everyone is ready (min 2 players).</p>
+    </section>
+
+    <section id="countdown-screen" class="card hidden">
+      <h2>Starting in</h2>
+      <div id="countdown" class="count">3</div>
+    </section>
+
+    <section id="race-screen" class="card hidden">
+      <div class="race-top">
+        <div id="words-left"></div>
+        <div id="current-word" class="word">—</div>
+        <input id="type-input" class="typebox" autocomplete="off" autocapitalize="off" spellcheck="false" />
+      </div>
+      <div id="track"></div>
+    </section>
+
+    <section id="finish-screen" class="card hidden">
+      <h2>Results</h2>
+      <div id="winner">—</div>
+      <ol id="scoreboard"></ol>
+      <button id="play-again" onclick="location.reload()">Play again</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Minimal prototype • Open source</span>
+  </footer>
+
+  <script src="client.js"></script>
+</body>
+</html>

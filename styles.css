@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Ubuntu,Arial,sans-serif}
+.container{max-width:900px;margin:0 auto;padding:24px;min-height:calc(100% - 40px)}
+.card{background:#fff;border:1px solid #ddd;border-radius:12px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,0.04);}
+.hidden{display:none}
+h1,h2{margin:0 0 16px}
+.field{margin:12px 0}
+label{display:block;font-size:14px;margin-bottom:6px;color:#444}
+input{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+button{padding:10px 14px;border:1px solid #222;border-radius:8px;background:#222;color:#fff;cursor:pointer;font-size:16px}
+button:disabled{opacity:.6;cursor:not-allowed}
+.hint{color:#666;font-size:13px;margin-top:8px}
+.count{font-size:64px;text-align:center;font-weight:800;padding:30px}
+.word{font-size:36px;font-weight:700;margin:8px 0}
+.typebox{font-size:20px;margin-top:8px}
+#track{margin-top:20px}
+.avatar{display:flex;align-items:center;margin:10px 0;gap:12px}
+.progress{flex:1;height:10px;border-radius:999px;background:#eee;overflow:hidden}
+.progress > div{height:100%;width:0%;background:#222;transition:width .15s}
+.badge{font-size:12px;padding:2px 8px;border:1px solid #222;border-radius:999px}
+.footer{height:40px;display:flex;align-items:center;justify-content:center;color:#666;font-size:12px}
+ul{list-style:none;margin:0;padding:0}
+li{padding:6px 0;border-bottom:1px dashed #eee}
+.race-top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+#words-left{font-size:14px;color:#555}
